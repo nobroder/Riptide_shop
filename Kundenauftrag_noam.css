@@ -1,0 +1,407 @@
+/*
+Farben
+weiss: #F0F0F2
+Dunkelblau: #1C418C
+helleres Dunkelblau: #27538C
+helleres hellblau: #95A7BF
+hellblau: #5B83A6
+*/
+
+html{
+    width: 100%;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    
+}
+body{
+    margin: 0;
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    color: #1C418C;
+}
+.container{
+    display: grid;
+    width: 99.1891%;
+    grid-template-columns: 10% 50% 20% 20.2%;
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Produkt Produkt Produkt"
+    "nav Produkt Produkt Produkt"
+    "nav ueber ueber ueber"
+    "footer shortlink jura jura";
+}
+header{
+    grid-area: header;
+    background-image: url(https://breakouts-shop.imgbolt.de/media/image/b7/09/39/cimage_112_1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 130%;
+}
+header img{
+    width: 30%;
+    margin-top: 50px;
+    margin-left: 10%;
+    
+}
+nav{
+    grid-area: nav;
+    background-color: #95A7BF;
+    margin-top: 34%;
+     
+    
+}
+
+nav a img{
+    display: flex;
+    width: 35%;
+    margin-bottom: 40px;
+    margin-left: 35%;
+}
+nav a > img{
+    margin-top: 15%;
+    
+}
+.active{
+    transform: scale(1.3);
+}
+
+
+.dropdown {
+    display: none; 
+    position: relative;
+    text-align: center;
+}
+
+.burger {
+    width: 30px;
+    cursor: pointer;
+    margin: 10px auto;
+    margin-left: 80%;
+    margin-top: 3%;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #1C418C;
+    border-radius: 2px;
+    margin: 5px 0;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #95A7BF;
+    width: 140px;
+    border-radius: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    margin-left: 28%;
+}
+
+.dropdown-content a {
+    color: #1C418C;
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+
+
+
+#section_kontakt{
+    grid-area: Kontakt;
+    margin-top: 3.75%;
+    padding: 1%;
+    background-color: #1C418C;
+    color:#F0F0F2;
+}
+#section_kontakt input{
+    background-color:#27538C;
+    border: none;
+    color:#F0F0F2;
+
+}
+#section_kontakt textarea{
+    background-color:#27538C;
+    border: none;
+    color:#F0F0F2;
+    margin-top: 1rem;
+    display: flex;
+}
+
+#section_kontakt button{
+    margin-top: 1%;
+    background-color: #95A7BF;
+}
+
+
+
+
+#container_prod{
+    grid-area: Produkt;
+    display: grid;
+    width: 98%;
+    height: 100%;
+    padding-left: 1.5%;
+    margin-top: 1%;
+    margin-bottom: 10%;
+    grid-template-columns:100%;
+    grid-template-areas: 
+    "div"
+    "div"
+    "div"
+    "div";
+}
+#linkneo{
+    height: 200px;
+}
+#linkneo:hover {
+    transform: scale(1.005);
+}
+#linkneo h1{
+    height: 100%;
+    background-image: url(https://www.mistral.com/media/catalog/category/category_waterwear_desktop_2203.jpg);
+    background-position: 40% 50%;
+    border-radius: 50px;
+    background-repeat: no-repeat;
+    margin: 0;
+    
+}
+
+#linkbord {
+    height: 200px;
+}
+#linkbord:hover {
+    transform: scale(1.005);
+}
+#linkbord h1{
+    height: 100%;
+    border-radius: 50px;
+    background-image: url(https://content.api.news/v3/images/bin/4a252d146deeb55147abaece7853355e);
+    background-position: 40% 50%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-bottom: 1%;
+    margin: 0;
+}
+#linkwax {
+    height: 200px;
+}
+#linkwax:hover {
+    transform: scale(1.005);
+}
+#linkwax h1{
+    height: 100%;
+    border-radius: 50px;
+    background-image: url(https://cdn.shopify.com/s/files/1/0113/8553/6569/files/waxing-surfboard.jpg?v=1550394235);
+    background-position: 40% 50%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: 0;
+   
+}
+#linkac {
+    height: 200px;
+}
+#linkac:hover {
+    transform: scale(1.01);
+}
+#linkac h1{
+    height: 100%;
+    border-radius: 50px;
+    background-image: url(https://www.airzen.fr/wp-content/uploads/2022/08/Image1-1-e1660746603129-768x431.png);
+    background-position: 40% 50%;
+    background-size: 100%;
+    margin: 0;
+    background-repeat: no-repeat;
+    
+}
+
+
+
+
+#container_prod h1{
+    text-align: center;
+    color: #F0F0F2;
+}
+
+
+
+
+
+
+#section_ueberuns{
+    grid-area: ueber;
+}
+
+#container_ueber{
+    display: grid;
+    gap: 3px;
+    width: 100%;
+    grid-template-columns: 10% 80% 10%;
+    grid-template-areas: 
+    ". div .";
+   
+    background-color: #5B83A6;
+    padding: 0;
+}
+
+footer{
+    grid-area: footer;
+    padding: 1%;
+    background-color: #27538C;
+
+}
+.shortlink{
+    grid-area: shortlink;
+    background-color: #27538C;
+    padding-top: 1%;
+}
+.shortlink img{
+    width: 5%;
+    margin-left: 7%;
+   padding-top: 3%;
+}
+
+address{
+grid-area: jura;
+text-align: center;
+background-color: #27538C;
+}
+
+@media only screen and (max-width: 850px){
+    .container{
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Produkt Produkt Produkt"
+    "nav ueber ueber ueber"
+    "footer footer jura jura";
+    }
+    header{
+        background-image: url(https://contents.mediadecathlon.com/p2508045/k$405ee2d3688e8b87b388e28aa940aeb3/1920x0/3024pt1880/6048xcr1861/default.jpg?format=auto);
+    }
+    #section_kontakt p{
+        display: none;
+    }
+    #section_ueberuns{
+        display: none;
+    }
+    
+}
+
+
+@media only screen and (max-width: 430px){
+    .container{
+        grid-template-areas: 
+        "header header header header"
+        "nav nav nav nav"
+        "Kontakt Kontakt Kontakt Kontakt"
+        "Produkt Produkt Produkt Produkt"
+        "ueber ueber ueber ueber"
+        "footer footer footer footer"
+        "jura jura jura jura";
+    }
+    header{
+        background-image: url(https://fitseer.com/wp-content/uploads/2021/02/A-man-surfing-a-huge-wave-with-his-surfboard.jpg);
+        height: 130px;
+    }
+    #section_kontakt{
+        display: none;
+    }
+    nav{
+        height: 60%;
+        margin-top: 0%;
+    }
+
+    nav a img{
+        display: inline;
+        width: 20px;
+        margin-top: 2%;
+        margin-left: 11%;
+    }
+   
+    footer{
+        text-align: center;
+    }
+    
+    
+  
+
+    nav{
+        height: 110%;
+    }
+    nav a img{
+        display: none;
+    }
+    
+    .dropdown {
+        display: block; 
+    }
+
+    #container_prod{
+        padding-top: 1%;
+    }
+
+
+
+
+    #linkneo h1{
+        height: 100%;
+        background-image: url(https://sombreirosurf.com/wp-content/uploads/2024/03/WSL-CT-2024-Pro-Bells-Beach-Victoria-Australia-Luana-Silva-Foto-Aaron-Hughes.jpg);
+        background-position: 40% 50%;
+        border-radius: 50px;
+        background-repeat: no-repeat;
+        margin: 0;
+        
+    }
+
+    #linkbord h1{
+        height: 100%;
+        background-image: url(https://mattsko.com/wp-content/uploads/2020/09/surfer-992.jpg);
+        background-position: 40% 50%;
+        border-radius: 50px;
+        background-repeat: no-repeat;
+        margin: 0;
+    }
+    #linkwax h1{
+        height: 100%;
+        border-radius: 50px;
+        background-image: url(https://img.freepik.com/premium-photo/male-surfer-sitting-squat-covering-surfboard-with-wax_501669-20190.jpg);
+        background-position: 10% 40%;
+        background-size: 100%;
+        background-repeat: no-repeat;
+        margin: 0;
+    
+    }
+
+    #linkac h1{
+
+        background-image: url(https://i.pinimg.com/originals/49/c8/bf/49c8bf8a8a8100cd8e802436565a3503.jpg);
+
+        
+    }
+
+
+}
+
+@media only screen and (max-width: 207px){
+    header{
+        background-image: none;
+            background-color: #5B83A6;
+    }
+    #section_kontakt{
+        display: none;
+    }
+
+}
+

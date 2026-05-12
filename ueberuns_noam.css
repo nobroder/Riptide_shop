@@ -1,0 +1,239 @@
+/*
+Farben
+weiss: #F0F0F2
+Dunkelblau: #1C418C
+helleres Dunkelblau: #27538C
+helleres hellblau: #95A7BF
+hellblau: #5B83A6
+*/
+
+html{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1rem;
+    margin: 0;
+
+}
+body{
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: #1C418C;
+}
+.container{
+    display: grid;
+    width: 98%;
+    grid-template-columns: 10% 50% 20% 22%;
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Produkt Produkt Produkt"
+    "nav Produkt Produkt Produkt"
+    "nav ueber ueber ueber"
+    "footer shortlink jura jura";
+}
+header{
+    grid-area: header;
+    background-image: url(https://breakouts-shop.imgbolt.de/media/image/b7/09/39/cimage_112_1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 130%;
+}
+header img{
+    width: 30%;
+    margin-top: 50px;
+    margin-left: 10%;
+}
+nav{
+    grid-area: nav;
+    background-color: #95A7BF;
+    margin-top: 34%;
+}
+nav a img{
+    display: flex;
+    width: 35%;
+    margin-bottom: 40px;
+    margin-left: 35%;
+}
+nav a > img{
+    margin-top: 15%;
+}
+.active{
+    transform: scale(1.3);
+}
+
+.dropdown {
+    display: none; 
+    position: relative;
+    text-align: center;
+}
+
+.burger {
+    width: 30px;
+    cursor: pointer;
+    margin: 10px auto;
+    margin-left: 80%;
+    margin-top: 5%;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #1C418C;
+    border-radius: 2px;
+    margin: 5px 0;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #95A7BF;
+    width: 140px;
+    border-radius: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    margin-left: 28%;
+}
+
+.dropdown-content a {
+    color: #1C418C;
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+
+
+
+#section_ueberuns{
+    grid-area: ueber;
+    
+}
+
+#container_ueber{
+    display: grid;
+    gap: 1%;
+    width: 98%;
+    height: 100%;
+    grid-template-columns: 50% 50%;
+    grid-template-areas: 
+    "div div";
+    background-color: #5B83A6;
+    margin-top: 3.75%;
+    padding-left: 1%;
+    padding-right: 1%;
+
+}
+
+footer{
+    grid-area: footer;
+    padding: 1%;
+    background-color: #27538C;
+
+}
+.shortlink{
+    grid-area: shortlink;
+    background-color: #27538C;
+    padding-top: 1%;
+}
+.shortlink img{
+    width: 5%;
+    margin-left: 7%;
+   
+}
+
+address{
+grid-area: jura;
+text-align: center;
+background-color: #27538C;
+}
+
+@media only screen and (max-width: 850px){
+    .container{
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Produkt Produkt Produkt"
+    "nav ueber ueber ueber"
+    "footer footer jura jura";
+}
+    header{
+        background-image: url(https://contents.mediadecathlon.com/p2508045/k$405ee2d3688e8b87b388e28aa940aeb3/1920x0/3024pt1880/6048xcr1861/default.jpg?format=auto);
+    }
+
+}
+
+@media only screen and (max-width: 650px){
+    #container_ueber{
+    grid-template-columns: 100%;
+        grid-template-areas: 
+        "div"
+        "div";
+        gap: 0;
+    }
+    
+}
+@media only screen and (max-width: 430px){
+    .container{
+        grid-template-areas: 
+        "header header header header"
+        "nav nav nav nav"
+        "Kontakt Kontakt Kontakt Kontakt"
+        "Produkt Produkt Produkt Produkt"
+        "ueber ueber ueber ueber"
+        "footer footer footer footer"
+        "jura jura jura jura";
+    }
+    header{
+        background-image: url(https://fitseer.com/wp-content/uploads/2021/02/A-man-surfing-a-huge-wave-with-his-surfboard.jpg);
+        height: 130px;
+    }
+
+    nav{
+        height: 60%;
+        margin-top: 0%;
+    }
+
+    nav a img{
+        display: inline;
+        width: 20px;
+        margin-top: 2%;
+        margin-left: 11%;
+    }
+   
+    footer{
+        text-align: center;
+    }
+    
+    
+}  
+@media only screen and (max-width: 430px){
+    nav{
+        height: 150%;
+    }
+    nav a img{
+        display: none;
+    }
+    
+    .dropdown {
+        display: block; 
+    }
+
+
+}
+
+
+@media only screen and (max-width: 207px){
+    header{
+        background-image: none;
+            background-color: #5B83A6;
+    }
+
+}
+

@@ -1,0 +1,257 @@
+/*
+Farben
+weiss: #F0F0F2
+Dunkelblau: #1C418C
+helleres Dunkelblau: #27538C
+helleres hellblau: #95A7BF
+hellblau: #5B83A6
+*/
+
+html{
+    width: 100%;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    
+}
+body{
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: #1C418C;
+}
+.container{
+    display: grid;
+    width: 98%;
+    grid-template-columns: 10% 50% 20% 22%;
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Kontakt Kontakt Kontakt"
+    "footer shortlink jura jura";
+}
+header{
+    grid-area: header;
+    background-image: url(https://breakouts-shop.imgbolt.de/media/image/b7/09/39/cimage_112_1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 130%;
+}
+header img{
+    width: 30%;
+    margin-top: 50px;
+    margin-left: 10%;
+}
+nav{
+    grid-area: nav;
+    background-color: #95A7BF;
+    margin-top: 34%;
+}
+nav a img{
+    display: flex;
+    width: 35%;
+    margin-bottom: 40px;
+    margin-left: 35%;
+}
+
+nav a > img{
+    margin-top: 15%;
+}
+.active{
+    transform: scale(1.3);
+}
+
+.dropdown {
+    display: none; 
+    position: relative;
+    text-align: center;
+}
+
+.burger {
+    width: 30px;
+    cursor: pointer;
+    margin: 10px auto;
+    margin-left: 80%;
+    margin-top: 5%;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #1C418C;
+    border-radius: 2px;
+    margin: 5px 0;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #95A7BF;
+    width: 140px;
+    border-radius: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    margin-left: 28%;
+}
+
+.dropdown-content a {
+    color: #1C418C;
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+
+
+
+#section_kontakt{
+    grid-area: Kontakt;
+    margin-top: 3.75%;
+    padding: 1%;
+    background-color: #1C418C;
+    color:#F0F0F2;
+}
+#section_kontakt input{
+    background-color:#27538C;
+    border: none;
+    color:#F0F0F2;
+
+}
+#section_kontakt textarea{
+    background-color:#27538C;
+    border: none;
+    color:#F0F0F2;
+    margin-top: 1rem;
+    display: flex;
+    height: 40%;
+    width: 80%;
+}
+
+#section_kontakt button{
+    margin-top: 1%;
+    background-color: #95A7BF;
+}
+
+
+#section_ueberuns{
+    grid-area: ueber;
+}
+
+#container_ueber{
+    display: grid;
+    gap: 3px;
+    width: 100%;
+    grid-template-columns: 50% 50%;
+    grid-template-areas: 
+    "div div";
+    padding: 1%;
+    background-color: #5B83A6;
+}
+
+footer{
+    grid-area: footer;
+    padding: 1%;
+    background-color: #27538C;
+
+}
+.shortlink{
+    grid-area: shortlink;
+    background-color: #27538C;
+    padding-top: 1%;
+}
+.shortlink img{
+    width: 5%;
+    margin-left: 7%;
+   padding-top: 3%;
+}
+
+address{
+grid-area: jura;
+text-align: center;
+background-color: #27538C;
+}
+
+@media only screen and (max-width: 850px){
+    .container{
+    grid-template-areas: 
+    "header header header header"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Kontakt Kontakt Kontakt"
+    "nav Kontakt Kontakt Kontakt"
+    "footer footer jura jura";
+}
+    header{
+        background-image: url(https://contents.mediadecathlon.com/p2508045/k$405ee2d3688e8b87b388e28aa940aeb3/1920x0/3024pt1880/6048xcr1861/default.jpg?format=auto);
+    }
+    #section_kontakt p{
+        display: none;
+    }
+    #section_ueberuns{
+        display: none;
+    }
+    
+}
+
+
+@media only screen and (max-width: 430px){
+    .container{
+        grid-template-areas: 
+        "header header header header"
+        "nav nav nav nav"
+        "Kontakt Kontakt Kontakt Kontakt"
+        "Kontakt Kontakt Kontakt Kontakt"
+        "footer footer jura jura";
+    }
+    header{
+        background-image: url(https://fitseer.com/wp-content/uploads/2021/02/A-man-surfing-a-huge-wave-with-his-surfboard.jpg);
+        height: 130px;
+    }
+
+    nav{
+        height: 60%;
+        margin-top: 0%;
+    }
+
+    nav a img{
+        display: inline;
+        width: 20px;
+        margin-top: 2%;
+        margin-left: 11%;
+    }
+   
+    footer{
+        text-align: center;
+    }
+
+    nav{
+        height: 150%;
+    }
+    nav a img{
+        display: none;
+    }
+    
+    .dropdown {
+        display: block; 
+    }
+
+    #container_prod{
+        padding-top: 25%;
+    }
+}
+@media only screen and (max-width: 207px){
+    header{
+        background-image: none;
+            background-color: #5B83A6;
+    }
+    #section_kontakt{
+        display: none;
+    }
+
+}
+
